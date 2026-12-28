@@ -1,0 +1,531 @@
+{
+  "nextIds": {
+    "company": 3,
+    "department": 10,
+    "post": 13,
+    "employee": 13
+  },
+  "companies": [
+    {
+      "id": 1,
+      "name": "GreenHeap Technologies",
+      "code": "GHT",
+      "industry": "Enterprise Software",
+      "createdAt": "2025-01-12T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Solstice Logistics",
+      "code": "SLX",
+      "industry": "Supply Chain & Fleet",
+      "createdAt": "2025-03-04T08:00:00.000Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "companyId": 1,
+      "name": "Engineering",
+      "code": "ENG",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "companyId": 1,
+      "name": "Product Management",
+      "code": "PRD",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "companyId": 1,
+      "name": "Operations",
+      "code": "OPS",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "companyId": 1,
+      "name": "Human Resources",
+      "code": "HRD",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "companyId": 1,
+      "name": "Finance",
+      "code": "FIN",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "companyId": 2,
+      "name": "Fleet Operations",
+      "code": "FLT",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "companyId": 2,
+      "name": "Dispatch Control",
+      "code": "DSP",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "companyId": 2,
+      "name": "Warehouse",
+      "code": "WHR",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "companyId": 2,
+      "name": "Compliance",
+      "code": "CMP",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "companyId": 1,
+      "name": "Manager",
+      "code": "MGR",
+      "parentId": null,
+      "level": 1,
+      "status": "active",
+      "description": "Owns departmental strategy, delivery targets, and budget accountability.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "companyId": 1,
+      "name": "Team Leader",
+      "code": "TLD",
+      "parentId": 1,
+      "level": 2,
+      "status": "active",
+      "description": "Coordinates sprint execution, reviews output, and mentors individual contributors.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "companyId": 1,
+      "name": "Senior Employee",
+      "code": "SNR",
+      "parentId": 2,
+      "level": 3,
+      "status": "active",
+      "description": "Leads complex technical or operational initiatives with minimal supervision.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "companyId": 1,
+      "name": "Junior Employee",
+      "code": "JNR",
+      "parentId": 3,
+      "level": 4,
+      "status": "active",
+      "description": "Executes guided tasks and develops domain proficiency under senior mentorship.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "companyId": 1,
+      "name": "Operations Lead",
+      "code": "OPL",
+      "parentId": 1,
+      "level": 2,
+      "status": "active",
+      "description": "Cross-functional operational lead coordinating vendors, SLAs, and compliance.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "companyId": 1,
+      "name": "Associate Analyst",
+      "code": "ASC",
+      "parentId": 5,
+      "level": 3,
+      "status": "active",
+      "description": "Maintains operational reporting, reconciliations, and recurring workflows.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "companyId": 1,
+      "name": "Trainee",
+      "code": "TRN",
+      "parentId": 6,
+      "level": 4,
+      "status": "inactive",
+      "description": "Legacy onboarding designation retained to preserve historical employee assignments.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "companyId": 2,
+      "name": "Director",
+      "code": "DIR",
+      "parentId": null,
+      "level": 1,
+      "status": "active",
+      "description": "Oversees regional logistics corridors, fleet safety, and carrier contracts.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "companyId": 2,
+      "name": "Hub Supervisor",
+      "code": "HSP",
+      "parentId": 8,
+      "level": 2,
+      "status": "active",
+      "description": "Directs shift throughput across dispatch bays and warehouse zones.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "companyId": 2,
+      "name": "Shift Coordinator",
+      "code": "SHC",
+      "parentId": 9,
+      "level": 3,
+      "status": "active",
+      "description": "Schedules drivers, monitors route exceptions, and handles escalations.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "companyId": 2,
+      "name": "Route Specialist",
+      "code": "RTS",
+      "parentId": 10,
+      "level": 4,
+      "status": "active",
+      "description": "Executes live load dispatch and delivery confirmation checks.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "companyId": 2,
+      "name": "Safety Officer",
+      "code": "SFT",
+      "parentId": 8,
+      "level": 2,
+      "status": "active",
+      "description": "Audits regulatory standards, driver rest logs, and incident responses.",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "updatedAt": "2026-11-15T09:00:00.000Z"
+    }
+  ],
+  "postDepartments": [
+    {
+      "postId": 1,
+      "departmentId": 1,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 1,
+      "departmentId": 2,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 1,
+      "departmentId": 3,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 1,
+      "departmentId": 4,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 1,
+      "departmentId": 5,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 2,
+      "departmentId": 1,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 2,
+      "departmentId": 2,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 2,
+      "departmentId": 3,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 3,
+      "departmentId": 1,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 3,
+      "departmentId": 2,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 3,
+      "departmentId": 4,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 4,
+      "departmentId": 1,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 4,
+      "departmentId": 2,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 4,
+      "departmentId": 3,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 4,
+      "departmentId": 5,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 5,
+      "departmentId": 3,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 5,
+      "departmentId": 5,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 6,
+      "departmentId": 3,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 6,
+      "departmentId": 4,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 6,
+      "departmentId": 5,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 7,
+      "departmentId": 3,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 8,
+      "departmentId": 6,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 8,
+      "departmentId": 7,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 8,
+      "departmentId": 8,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 9,
+      "departmentId": 6,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 9,
+      "departmentId": 8,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 10,
+      "departmentId": 7,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 10,
+      "departmentId": 8,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 11,
+      "departmentId": 6,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 11,
+      "departmentId": 7,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 12,
+      "departmentId": 6,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "postId": 12,
+      "departmentId": 9,
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "companyId": 1,
+      "employeeCode": "GH-1001",
+      "fullName": "Priya Nair",
+      "email": "priya.nair@greenheap.io",
+      "departmentId": 1,
+      "postId": 1,
+      "joinedAt": "2022-04-01",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "companyId": 1,
+      "employeeCode": "GH-1002",
+      "fullName": "Daniel Okafor",
+      "email": "daniel.okafor@greenheap.io",
+      "departmentId": 2,
+      "postId": 1,
+      "joinedAt": "2022-07-15",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "companyId": 1,
+      "employeeCode": "GH-1004",
+      "fullName": "Mei-Ling Zhou",
+      "email": "meiling.zhou@greenheap.io",
+      "departmentId": 1,
+      "postId": 2,
+      "joinedAt": "2023-01-09",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "companyId": 1,
+      "employeeCode": "GH-1008",
+      "fullName": "Rohan Kulkarni",
+      "email": "rohan.kulkarni@greenheap.io",
+      "departmentId": 1,
+      "postId": 3,
+      "joinedAt": "2023-05-22",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "companyId": 1,
+      "employeeCode": "GH-1011",
+      "fullName": "Hannah Alvarez",
+      "email": "hannah.alvarez@greenheap.io",
+      "departmentId": 2,
+      "postId": 3,
+      "joinedAt": "2023-08-14",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "companyId": 1,
+      "employeeCode": "GH-1015",
+      "fullName": "Liam Kowalski",
+      "email": "liam.kowalski@greenheap.io",
+      "departmentId": 1,
+      "postId": 4,
+      "joinedAt": "2024-02-01",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "companyId": 1,
+      "employeeCode": "GH-1019",
+      "fullName": "Nadia Benali",
+      "email": "nadia.benali@greenheap.io",
+      "departmentId": 3,
+      "postId": 5,
+      "joinedAt": "2024-04-18",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "companyId": 1,
+      "employeeCode": "GH-1023",
+      "fullName": "Samuel Mensah",
+      "email": "samuel.mensah@greenheap.io",
+      "departmentId": 5,
+      "postId": 6,
+      "joinedAt": "2024-09-02",
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "companyId": 1,
+      "employeeCode": "GH-1026",
+      "fullName": "Chloe Bennett",
+      "email": "chloe.bennett@greenheap.io",
+      "departmentId": 3,
+      "postId": 7,
+      "joinedAt": "2025-01-20",
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "companyId": 2,
+      "employeeCode": "SL-201",
+      "fullName": "Martin Lindholm",
+      "email": "martin.lindholm@solsticelog.io",
+      "departmentId": 6,
+      "postId": 8,
+      "joinedAt": "2023-03-11",
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "companyId": 2,
+      "employeeCode": "SL-204",
+      "fullName": "Farah Qureshi",
+      "email": "farah.qureshi@solsticelog.io",
+      "departmentId": 8,
+      "postId": 9,
+      "joinedAt": "2023-11-06",
+      "status": "active"
+    },
+    {
+      "id": 12,
+      "companyId": 2,
+      "employeeCode": "SL-209",
+      "fullName": "Tomasz Nowak",
+      "email": "tomasz.nowak@solsticelog.io",
+      "departmentId": 7,
+      "postId": 10,
+      "joinedAt": "2024-06-17",
+      "status": "active"
+    }
+  ]
+}

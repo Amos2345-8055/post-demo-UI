@@ -1,0 +1,6 @@
+{
+  "name": "GreenHeap HRM — Post Hierarchy",
+  "description": "Company-wide reusable post and designation hierarchy management with automatic 4-level calculation, visual reporting tree, multi-department mapping, integrity validation, and Laravel implementation blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
